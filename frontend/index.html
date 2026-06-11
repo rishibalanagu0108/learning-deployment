@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Profile App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>User Profile App</h1>
+
+      <!-- Form to add a new user -->
+      <div class="form-card">
+        <h2>Add User</h2>
+        <input type="text"  id="name"  placeholder="Full Name" />
+        <input type="email" id="email" placeholder="Email Address" />
+        <input type="tel"   id="phone" placeholder="Phone Number" />
+        <button onclick="saveUser()">Save User</button>
+        <p id="message"></p>
+      </div>
+
+      <!-- Section to display all saved users -->
+      <div id="user-list">
+        <h2>All Users</h2>
+        <div id="users"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
